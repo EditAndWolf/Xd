@@ -3,19 +3,20 @@
 Juego de vigilancia nocturna con terror acuático, hecho en un solo archivo HTML con Three.js.
 
 ## Jugar
-- Abre `index.html` en el navegador, o visita la página de GitHub Pages del repositorio.
-- Necesita internet la primera vez para cargar Three.js desde jsDelivr.
+- Juega en línea: https://editandwolf.github.io/Xd/
+- `index.html` es la página principal publicada por GitHub Pages.
+- Necesita internet para cargar Three.js desde jsDelivr.
 
 ## Controles
-- **Oficina:** arrastra para mirar, usa ◄ ► para moverte de lado y ↺ ↻ para girar. En celular también puedes tocar los bordes del visor y los botones ▲ ▼.
-- **Puertas y luces:** toca los paneles de las puertas, el botón de luz frontal o mantén la linterna.
-- **Cámaras:** toca el monitor de la mesa. Desliza el dedo a izquierda o derecha para cambiar de cámara y toca ✕ para salir.
+- **Oficina:** arrastra en la vista para mirar y usa ◄ ► para girar.
+- **Puertas y luces:** usa los controles en pantalla; mantén pulsada la linterna para iluminar.
+- **Casco:** actívalo cuando Ajo aparezca en el ducto.
+- **Cámaras:** abre el monitor y elige una cámara. Desliza a izquierda o derecha para cambiar y toca ✕ para salir.
+- **Campana:** en la cámara 5, mantén pulsado el control para darle cuerda.
+- **Custom Night:** ajusta la dificultad de cada criatura antes de empezar. El menú también permite elegir noche y calidad gráfica.
 
 ## Publicar en GitHub Pages
-1. Crea un repositorio nuevo en GitHub, por ejemplo `marea-nocturna`.
-2. Sube estos archivos (`index.html`, `README.md`, `.nojekyll`).
-3. En el repositorio ve a **Settings → Pages**, elige la rama `main` y la carpeta `/ (root)`.
-4. Tu juego quedará en `https://TU-USUARIO.github.io/marea-nocturna/`.
+GitHub Pages ya está configurado para este repositorio. Los cambios en `main` se publican automáticamente con el flujo de trabajo de `.github/workflows/pages.yml`.
 
 ## Licencia
 Proyecto personal. Todos los personajes y el escenario son originales.
