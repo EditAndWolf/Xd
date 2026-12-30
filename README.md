@@ -16,7 +16,7 @@ Juego de vigilancia nocturna con terror acuático, hecho en un solo archivo HTML
 - **Custom Night:** ajusta la dificultad de cada criatura antes de empezar. El menú también permite elegir noche y calidad gráfica.
 
 ## Publicar en GitHub Pages
-GitHub Pages ya está configurado para este repositorio. Los cambios en `main` se publican automáticamente con el flujo de trabajo de `.github/workflows/pages.yml`.
+GitHub Pages ya está configurado para publicar la rama `main` desde la carpeta `/ (root)`. Los cambios publicados en esa rama se reflejan automáticamente en la página del juego.
 
 ## Licencia
 Proyecto personal. Todos los personajes y el escenario son originales.
